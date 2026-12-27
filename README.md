@@ -2,7 +2,7 @@
 
 An open-source directory of **visual animation styles** for reels, shorts, and TikToks — looks you can build with code (three.js, GSAP, canvas, HTML/CSS) or an AI coding agent, with no footage or After Effects. Browse a style on the left, see a preview on the right, and expand the **Prompt / build recipe** for how to make it.
 
-**Live site:** [visual-style-iota.vercel.app](https://visual-style-iota.vercel.app/) · **Repo:** [github.com/chirag1718/Visual-Style](https://github.com/chirag1718/Visual-Style)
+**Live site:** [visualstyles.vercel.app](https://visualstyles.vercel.app/) · **Repo:** [github.com/chirag1718/Visual-Style](https://github.com/chirag1718/Visual-Style)
 
 Built with [Vite](https://vite.dev/) + TypeScript. No framework runtime, no backend — just a static site that's easy to fork and contribute to.
 
