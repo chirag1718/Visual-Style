@@ -97,6 +97,16 @@ npm run preview   # preview the production build
 
 `vite.config.ts` uses `base: './'`, so `dist/` works on Vercel, Netlify, GitHub Pages subfolders, or any static host. Deployment is handled by [Vercel](https://vercel.com/) (`npm run build` → `dist`), so every push to `main` goes live automatically and every pull request gets a preview URL.
 
+## Analytics
+
+The live site includes privacy-friendly [Umami](https://umami.is/) analytics as a single `<script>` tag in [`index.html`](index.html):
+
+```html
+<script defer src="https://cloud.umami.is/script.js" data-website-id="336a1a64-4a80-4c43-bc98-98a640ad4b91"></script>
+```
+
+If you fork this repo, **remove or replace that line with your own Website ID** so your visitors aren't counted in the upstream site's stats. To use a self-hosted Umami instance instead, swap the `src` for your instance's `script.js` URL (or `/stats/script.js` if proxied on Vercel).
+
 ## Add a new style to this repo
 
 No frameworks, no build plugins, no config to edit — **one image + one data entry** is all it takes.
