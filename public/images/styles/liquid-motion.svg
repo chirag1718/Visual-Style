@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="LIQUID MOTION visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#17313D"/>
+      <stop offset="100%" stop-color="#0B161D"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#72EFDD" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#72EFDD" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#72EFDD"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#72EFDD" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">LIQUID</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">MOTION</text>
+  <g>
+        <path d="M160 420 c-25 -60 40 -115 100 -95 c35 -45 115 -30 125 30 c45 25 35 105 -25 120 c-30 55 -125 50 -150 5 c-55 5 -65 -30 -50 -60 z" fill="#72EFDD" fill-opacity="0.75"/>
+        <ellipse cx="235" cy="370" rx="42" ry="18" transform="rotate(-25 235 370)" fill="#F5F2EB" opacity="0.55"/>
+        <circle cx="345" cy="470" r="18" fill="#F5F2EB" opacity="0.35"/>
+        <path d="M120 500 q40 -30 75 -15" fill="none" stroke="#72EFDD" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+        <text x="270" y="590" font-family="monospace" font-size="13" fill="#72EFDD" text-anchor="middle" opacity="0.7">STRETCH · SQUASH · SETTLE</text>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#72EFDD"/>
+</svg>

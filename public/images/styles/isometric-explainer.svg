@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="ISOMETRIC EXPLAINER visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#263d10"/>
+      <stop offset="100%" stop-color="#111a08"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#B8F44A" stroke-width="0.5" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#B8F44A" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#B8F44A"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#B8F44A" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">ISOMETRIC</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">EXPLAINER</text>
+  <g fill="none" stroke="#B8F44A" stroke-width="2">
+        <polygon points="270,300 420,380 270,460 120,380" fill="#B8F44A" fill-opacity="0.05"/>
+        <polygon points="200,370 235,352 270,370 235,388" fill="#B8F44A" fill-opacity="0.12"/>
+            <path d="M200 370 v40 l35 18 v-40 z M270 370 v40 l-35 18 v-40 z" fill="#B8F44A" fill-opacity="0.06"/><polygon points="255,342 290,324 325,342 290,360" fill="#B8F44A" fill-opacity="0.12"/>
+            <path d="M255 342 v40 l35 18 v-40 z M325 342 v40 l-35 18 v-40 z" fill="#B8F44A" fill-opacity="0.06"/><polygon points="310,314 345,296 380,314 345,332" fill="#B8F44A" fill-opacity="0.12"/>
+            <path d="M310 314 v40 l35 18 v-40 z M380 314 v40 l-35 18 v-40 z" fill="#B8F44A" fill-opacity="0.06"/>
+        <path d="M270 300 v-40 M200 310 v-30 M340 310 v-30" stroke-dasharray="4 5" opacity="0.55"/>
+        <text x="270" y="575" font-family="Arial,sans-serif" font-size="15" fill="#B8F44A" text-anchor="middle" stroke="none" opacity="0.7" letter-spacing="3">30? PROJECTION ? BUILD IN ORDER</text>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#B8F44A"/>
+</svg>

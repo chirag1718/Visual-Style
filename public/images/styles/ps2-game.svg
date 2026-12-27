@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="PS2 GAME SCENE visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#142840"/>
+      <stop offset="100%" stop-color="#081018"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#4CC9F0" stroke-width="0.5" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#4CC9F0" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#4CC9F0"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#4CC9F0" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">PS2 GAME</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">SCENE</text>
+  <g fill="none" stroke="#4CC9F0" stroke-width="2">
+        <circle cx="160" cy="350" r="55" opacity="0.8"/><circle cx="160" cy="350" r="28" opacity="0.4"/>
+        <path d="M160 350 L205 315" stroke-width="3"/><path d="M160 295 v110 M105 350 h110" opacity="0.25"/>
+        <polygon points="285,305 290,316 302,316 295,324 298,336 285,329 272,336 275,324 268,316 280,316" fill="#4CC9F0" fill-opacity="0.35"/><polygon points="327,305 332,316 344,316 337,324 340,336 327,329 314,336 317,324 310,316 322,316" fill="#4CC9F0" fill-opacity="0.35"/><polygon points="369,305 374,316 386,316 379,324 382,336 369,329 356,336 359,324 352,316 364,316" fill="#4CC9F0" fill-opacity="0.35"/>
+        <rect x="100" y="420" width="40" height="75" fill="#4CC9F0" fill-opacity="0.15"/>
+        <circle cx="120" cy="405" r="15" fill="#4CC9F0" fill-opacity="0.2"/>
+        <rect x="140" y="440" width="70" height="55" fill="#4CC9F0" fill-opacity="0.08" stroke-dasharray="4 4" opacity="0.6"/>
+        <rect x="90" y="520" width="360" height="44" rx="2" fill="#F2D600" stroke="none"/>
+        <text x="270" y="550" font-family="Arial Black,Arial,sans-serif" font-size="24" fill="#141414" text-anchor="middle" letter-spacing="3">MISSION PASSED</text>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#4CC9F0"/>
+</svg>

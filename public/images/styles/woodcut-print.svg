@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="WOODCUT PRINT visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#242424"/>
+      <stop offset="100%" stop-color="#0E0E0E"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#F5F2EB" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#F5F2EB" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#F5F2EB"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#F5F2EB" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">WOODCUT</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">PRINT</text>
+  <g>
+        <rect x="90" y="290" width="360" height="260" fill="#0A0A0A" stroke="#F5F2EB" stroke-width="2"/>
+        <circle cx="270" cy="420" r="95" fill="#F5F2EB"/>
+        <g stroke="#0A0A0A" stroke-width="3">
+          <path d="M185 355 q-12 65 0 130"/><path d="M209 355 q12 65 0 130"/><path d="M233 355 q-12 65 0 130"/><path d="M257 355 q12 65 0 130"/><path d="M281 355 q-12 65 0 130"/><path d="M305 355 q12 65 0 130"/><path d="M329 355 q-12 65 0 130"/><path d="M353 355 q12 65 0 130"/>
+        </g>
+        <g stroke="#F5F2EB" stroke-width="2.5">
+          <path d="M105 310 h60 M375 310 h60"/><path d="M105 324 h60 M375 324 h60"/><path d="M105 338 h60 M375 338 h60"/><path d="M105 352 h60 M375 352 h60"/><path d="M105 366 h60 M375 366 h60"/>
+        </g>
+        <text x="270" y="595" font-family="Georgia,serif" font-size="15" fill="#F5F2EB" text-anchor="middle" opacity="0.6" letter-spacing="4">GOUGED RELIEF · TWO INKS</text>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#F5F2EB"/>
+</svg>

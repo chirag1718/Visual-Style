@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="HALFTONE BEAT visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#232323"/>
+      <stop offset="100%" stop-color="#111111"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#E63946" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#E63946" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#E63946"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E63946" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">HALFTONE</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">BEAT</text>
+  <defs><pattern id="ht" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.2" fill="#F5F2EB" opacity="0.65"/></pattern></defs>
+        <g>
+          <circle cx="270" cy="420" r="110" fill="url(#ht)"/>
+          <rect x="90" y="360" width="360" height="110" fill="#0A0A0A"/>
+          <text x="270" y="440" font-family="Arial Black,Arial,sans-serif" font-size="72" font-weight="900" fill="#F5F2EB" text-anchor="middle">BAM</text>
+          <rect x="395" y="300" width="55" height="55" fill="#E63946"/>
+        </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#E63946"/>
+</svg>

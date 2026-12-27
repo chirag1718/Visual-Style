@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="SHADOW PUPPETRY visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#3D220C"/>
+      <stop offset="100%" stop-color="#1A0E06"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#F4A261" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#F4A261" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#F4A261"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#F4A261" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">SHADOW</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">PUPPETRY</text>
+  <g>
+        <ellipse cx="270" cy="420" rx="180" ry="150" fill="#F4A261" fill-opacity="0.22"/>
+        <ellipse cx="270" cy="420" rx="145" ry="120" fill="#F4A261" fill-opacity="0.18"/>
+        <g fill="#0A0604" stroke="#0A0604" stroke-width="3">
+          <circle cx="255" cy="365" r="34"/>
+          <path d="M255 400 q35 5 45 45 l20 95 -110 0 15 -95 q5 -40 30 -45 z"/>
+          <path d="M290 430 l65 -55 12 12 -60 60 z M215 435 l-50 45 -10 -12 48 -50 z"/>
+          <line x1="255" y1="330" x2="255" y2="570" stroke="#0A0604" stroke-width="4"/>
+        </g>
+        <circle cx="245" cy="358" r="4" fill="#F4A261"/><circle cx="268" cy="358" r="4" fill="#F4A261"/>
+        <circle cx="255" cy="460" r="5" fill="#F4A261"/><circle cx="255" cy="495" r="5" fill="#F4A261"/>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#F4A261"/>
+</svg>

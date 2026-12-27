@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="3D MAP ROUTE visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#12332e"/>
+      <stop offset="100%" stop-color="#081614"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#06D6A0" stroke-width="0.5" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#06D6A0" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#06D6A0"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#06D6A0" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">3D MAP</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">ROUTE</text>
+  <g fill="none" stroke="#06D6A0" stroke-width="2">
+        <rect x="90" y="280" width="360" height="260" rx="4" fill="#F5F2EB" fill-opacity="0.07" opacity="0.5"/>
+        <rect x="120" y="310" width="45" height="45" fill="#06D6A0" fill-opacity="0.08" stroke="#06D6A0" stroke-width="1" opacity="0.5"/><rect x="120" y="420" width="45" height="45" fill="#06D6A0" fill-opacity="0.08" stroke="#06D6A0" stroke-width="1" opacity="0.5"/><rect x="200" y="310" width="45" height="45" fill="#06D6A0" fill-opacity="0.08" stroke="#06D6A0" stroke-width="1" opacity="0.5"/><rect x="200" y="420" width="45" height="45" fill="#06D6A0" fill-opacity="0.08" stroke="#06D6A0" stroke-width="1" opacity="0.5"/><rect x="280" y="310" width="45" height="45" fill="#06D6A0" fill-opacity="0.08" stroke="#06D6A0" stroke-width="1" opacity="0.5"/><rect x="280" y="420" width="45" height="45" fill="#06D6A0" fill-opacity="0.08" stroke="#06D6A0" stroke-width="1" opacity="0.5"/><rect x="360" y="310" width="45" height="45" fill="#06D6A0" fill-opacity="0.08" stroke="#06D6A0" stroke-width="1" opacity="0.5"/><rect x="360" y="420" width="45" height="45" fill="#06D6A0" fill-opacity="0.08" stroke="#06D6A0" stroke-width="1" opacity="0.5"/>
+        <path d="M100 395 C160 395 180 350 235 370 C290 390 330 440 420 400" stroke="#06D6A0" stroke-width="4" stroke-dasharray="10 6"/>
+        <path d="M135 380 a35 35 0 0 1 35 35" stroke="#4CC9F0" stroke-width="6" opacity="0.35"/>
+        <path d="M420 355 C420 338 444 338 444 355 C444 375 432 390 432 390 C432 390 420 375 420 355 Z" fill="#06D6A0" stroke="none"/>
+        <circle cx="432" cy="355" r="5" fill="#0a1a18" stroke="none"/>
+        <rect x="100" y="555" width="150" height="34" fill="#06D6A0" stroke="none"/>
+        <text x="175" y="577" font-family="Arial Black,Arial,sans-serif" font-size="15" fill="#0a1a18" text-anchor="middle">ETA 04:00 ? ARRIVED</text>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#06D6A0"/>
+</svg>

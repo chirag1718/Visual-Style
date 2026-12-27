@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="EXPLODED BREAKDOWN visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#10303d"/>
+      <stop offset="100%" stop-color="#08141a"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#80FFDB" stroke-width="0.5" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#80FFDB" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#80FFDB"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#80FFDB" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">EXPLODED</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">BREAKDOWN</text>
+  <g fill="none" stroke="#80FFDB" stroke-width="2">
+        <polygon points="180,300 320,275 360,295 220,320" fill="#80FFDB" fill-opacity="0.05"/><polygon points="194,346 334,321 374,341 234,366" fill="#80FFDB" fill-opacity="0.08"/><polygon points="208,392 348,367 388,387 248,412" fill="#80FFDB" fill-opacity="0.11"/><polygon points="222,438 362,413 402,433 262,458" fill="#80FFDB" fill-opacity="0.14"/><polygon points="236,484 376,459 416,479 276,504" fill="#80FFDB" fill-opacity="0.16999999999999998"/>
+        <line x1="320" y1="310" x2="380" y2="310" opacity="0.5" stroke-dasharray="3 3"/><text x="388" y="315" font-family="monospace" font-size="13" fill="#80FFDB" stroke="none" opacity="0.85">GLASS</text><line x1="326" y1="356" x2="386" y2="356" opacity="0.5" stroke-dasharray="3 3"/><text x="394" y="361" font-family="monospace" font-size="13" fill="#80FFDB" stroke="none" opacity="0.85">SCREEN</text><line x1="332" y1="402" x2="392" y2="402" opacity="0.5" stroke-dasharray="3 3"/><text x="400" y="407" font-family="monospace" font-size="13" fill="#80FFDB" stroke="none" opacity="0.85">FRAME</text><line x1="338" y1="448" x2="398" y2="448" opacity="0.5" stroke-dasharray="3 3"/><text x="406" y="453" font-family="monospace" font-size="13" fill="#80FFDB" stroke="none" opacity="0.85">BOARD</text><line x1="344" y1="494" x2="404" y2="494" opacity="0.5" stroke-dasharray="3 3"/><text x="412" y="499" font-family="monospace" font-size="13" fill="#80FFDB" stroke="none" opacity="0.85">BATTERY</text>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#80FFDB"/>
+</svg>

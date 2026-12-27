@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="RISOGRAPH PRINT visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#32203D"/>
+      <stop offset="100%" stop-color="#1A1020"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#FF48B0" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#FF48B0" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#FF48B0"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FF48B0" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">RISOGRAPH</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">PRINT</text>
+  <g>
+        <rect x="100" y="285" width="340" height="280" fill="#F5F2EA" opacity="0.92"/>
+        <circle cx="255" cy="410" r="85" fill="#3A86FF" fill-opacity="0.75" style="mix-blend-mode:multiply"/>
+        <circle cx="285" cy="425" r="85" fill="#FF48B0" fill-opacity="0.7" style="mix-blend-mode:multiply"/>
+        <rect x="140" y="480" width="210" height="48" fill="#3A86FF" fill-opacity="0.7" style="mix-blend-mode:multiply"/>
+        <text x="148" y="512" font-family="Arial Black,Arial,sans-serif" font-size="22" fill="#FF48B0">TWO INKS</text>
+        <circle cx="140" cy="320" r="2" fill="#111" opacity="0.3"/><circle cx="390" cy="330" r="2" fill="#111" opacity="0.3"/><circle cx="160" cy="520" r="2" fill="#111" opacity="0.3"/><circle cx="410" cy="510" r="2" fill="#111" opacity="0.3"/><circle cx="340" cy="360" r="2" fill="#111" opacity="0.3"/>
+        <text x="270" y="598" font-family="monospace" font-size="12" fill="#FF48B0" text-anchor="middle">+3PX MISREGISTRATION</text>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#FF48B0"/>
+</svg>

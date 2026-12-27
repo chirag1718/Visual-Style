@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="GLASS NEON PRISM visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#2A1348"/>
+      <stop offset="100%" stop-color="#120A24"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#80FFDB" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#80FFDB" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#80FFDB"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#80FFDB" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">GLASS NEON</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">PRISM</text>
+  <defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF4FD8" stop-opacity="0.45"/><stop offset="100%" stop-color="#80FFDB" stop-opacity="0.35"/></linearGradient><filter id="pg-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+        <g>
+          <polygon points="270,300 390,470 150,470" fill="url(#pg)" stroke="#80FFDB" stroke-width="2.5"/>
+          <polygon points="270,300 330,470 270,470" fill="#F5F2EB" fill-opacity="0.12"/>
+          <line x1="105" y1="430" x2="205" y2="430" stroke="#FF4FD8" stroke-width="4" filter="url(#pg-glow)" opacity="0.8"/>
+          <path d="M330 390 L450 340 M330 420 L450 420 M330 450 L450 500" stroke="#80FFDB" stroke-width="2" opacity="0.55"/>
+          <rect x="150" y="520" width="240" height="34" rx="17" fill="#1B0E33" stroke="#80FFDB" stroke-width="1"/>
+          <text x="270" y="543" font-family="Arial,sans-serif" font-size="14" fill="#F5F2EB" text-anchor="middle" opacity="0.8">word by word on the beat</text>
+        </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#80FFDB"/>
+</svg>

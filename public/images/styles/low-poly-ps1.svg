@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="LOW-POLY PS1 visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#2b1840"/>
+      <stop offset="100%" stop-color="#120a1a"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#9D4EDD" stroke-width="0.5" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#9D4EDD" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#9D4EDD"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9D4EDD" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">LOW-POLY</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">PS1</text>
+  <g fill="none" stroke="#9D4EDD" stroke-width="2">
+        <polygon points="120,460 180,340 300,320 390,400 350,500 160,510" fill="#9D4EDD" fill-opacity="0.1"/>
+        <path d="M180 340 L270 420 L390 400 M270 420 L350 500 M120 460 L270 420" opacity="0.6"/>
+        <path d="M180 340 L120 460 M300 320 L270 420 M390 400 L160 510" opacity="0.3"/>
+        <rect x="95" y="530" width="9" height="9" fill="#9D4EDD" opacity="0.35" stroke="none"/><rect x="107" y="530" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="119" y="530" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="131" y="530" width="9" height="9" fill="#9D4EDD" opacity="0.35" stroke="none"/><rect x="143" y="530" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="95" y="542" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="107" y="542" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="119" y="542" width="9" height="9" fill="#9D4EDD" opacity="0.35" stroke="none"/><rect x="131" y="542" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="143" y="542" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="95" y="554" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="107" y="554" width="9" height="9" fill="#9D4EDD" opacity="0.35" stroke="none"/><rect x="119" y="554" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="131" y="554" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="143" y="554" width="9" height="9" fill="#9D4EDD" opacity="0.35" stroke="none"/><rect x="95" y="566" width="9" height="9" fill="#9D4EDD" opacity="0.35" stroke="none"/><rect x="107" y="566" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="119" y="566" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/><rect x="131" y="566" width="9" height="9" fill="#9D4EDD" opacity="0.35" stroke="none"/><rect x="143" y="566" width="9" height="9" fill="#9D4EDD" opacity="0.1" stroke="none"/>
+        <text x="270" y="600" font-family="monospace" font-size="15" fill="#9D4EDD" text-anchor="middle" stroke="none" opacity="0.7">CHUNKY PIXELS ? WOBBLY VERTICES</text>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#9D4EDD"/>
+</svg>

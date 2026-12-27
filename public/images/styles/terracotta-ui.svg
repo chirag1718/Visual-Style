@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="TERRACOTTA UI visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#42271A"/>
+      <stop offset="100%" stop-color="#26160E"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#C85A38" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#C85A38" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#C85A38"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#C85A38" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">TERRACOTTA</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">UI</text>
+  <g>
+        <rect x="105" y="300" width="330" height="240" rx="4" fill="#F3E7D8" opacity="0.12" stroke="#C85A38" stroke-width="1.5"/>
+        <rect x="130" y="335" width="220" height="42" rx="3" fill="#F3E7D8" opacity="0.9"/>
+        <text x="148" y="363" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#2A1A12">WARM  PAPER</text>
+        <rect x="130" y="395" width="170" height="42" rx="3" fill="#F3E7D8" opacity="0.7"/>
+        <text x="148" y="423" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#2A1A12">MOTION  UI</text>
+        <rect x="280" y="455" width="125" height="60" rx="6" fill="#C85A38"/>
+        <text x="342" y="492" font-family="Arial Black,Arial,sans-serif" font-size="18" fill="#F3E7D8" text-anchor="middle">STAMPED</text>
+        <circle cx="165" cy="490" r="24" fill="none" stroke="#C85A38" stroke-width="3" opacity="0.8"/>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#C85A38"/>
+</svg>

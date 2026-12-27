@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="CHALKBOARD SKETCH visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#1E3A32"/>
+      <stop offset="100%" stop-color="#12241E"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#E8E4D4" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#E8E4D4" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#E8E4D4"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E8E4D4" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">CHALKBOARD</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">SKETCH</text>
+  <g>
+        <rect x="80" y="280" width="380" height="270" fill="#1E3A32" stroke="#9C6B3F" stroke-width="12"/>
+        <g fill="none" stroke="#F5F2EB" stroke-linecap="round" opacity="0.85">
+          <path d="M120 330 l70 -25 25 35 60 -40 30 25" stroke-width="3"/>
+          <path d="M120 390 h150 M120 415 h110 M120 440 h170" stroke-width="2.5" opacity="0.7"/>
+          <path d="M320 360 l70 0 m-20 -15 l20 15 -20 15" stroke-width="3"/>
+          <path d="M310 470 q50 -70 110 -10" stroke-width="2" stroke-dasharray="6 5"/>
+        </g>
+        <text x="120" y="515" font-family="Georgia,serif" font-size="30" fill="#F5F2EB" opacity="0.9">E = mc²</text>
+        <circle cx="130" cy="350" r="2" fill="#F5F2EB" opacity="0.4"/><circle cx="240" cy="320" r="1.5" fill="#F5F2EB" opacity="0.4"/><circle cx="355" cy="395" r="2" fill="#F5F2EB" opacity="0.4"/><circle cx="405" cy="460" r="1.5" fill="#F5F2EB" opacity="0.4"/><circle cx="180" cy="495" r="2" fill="#F5F2EB" opacity="0.4"/><circle cx="290" cy="375" r="1.5" fill="#F5F2EB" opacity="0.4"/>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#E8E4D4"/>
+</svg>

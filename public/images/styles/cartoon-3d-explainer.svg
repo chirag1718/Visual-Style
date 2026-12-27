@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="3D CARTOON EXPLAINER visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#3d260e"/>
+      <stop offset="100%" stop-color="#1a1006"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#FF9F1C" stroke-width="0.5" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#FF9F1C" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#FF9F1C"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FF9F1C" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">3D CARTOON</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">EXPLAINER</text>
+  <g fill="none" stroke="#FF9F1C" stroke-width="2.5">
+        <circle cx="270" cy="420" r="95" opacity="0.45"/><circle cx="270" cy="420" r="65" fill="#FF9F1C" fill-opacity="0.12"/>
+        <circle cx="270" cy="420" r="125" opacity="0.2" stroke-dasharray="8 8"/>
+        <path d="M380 310 L295 405" stroke-width="5"/>
+        <path d="M295 405 L270 430 M295 405 L312 430 M295 405 L280 380" stroke-width="2.5"/>
+        <line x1="405" y1="420" x2="427" y2="420" stroke-width="3"/><line x1="337.5" y1="536.9134295108992" x2="348.5" y2="555.9659883941569" stroke-width="3"/><line x1="202.50000000000003" y1="536.9134295108993" x2="191.50000000000003" y2="555.965988394157" stroke-width="3"/><line x1="135" y1="420" x2="113" y2="420" stroke-width="3"/><line x1="202.49999999999994" y1="303.08657048910084" x2="191.49999999999994" y2="284.0340116058432" stroke-width="3"/><line x1="337.5" y1="303.0865704891008" x2="348.5" y2="284.03401160584315" stroke-width="3"/>
+        <rect x="150" y="540" width="240" height="30" fill="#F2D600" stroke="none"/>
+        <text x="270" y="561" font-family="Arial Black,Arial,sans-serif" font-size="16" fill="#141414" text-anchor="middle">WHAT IF?</text>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#FF9F1C"/>
+</svg>

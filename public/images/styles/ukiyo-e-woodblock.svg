@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="UKIYO-E WOODBLOCK visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#1D3B5C"/>
+      <stop offset="100%" stop-color="#101E2E"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#E76F51" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#E76F51" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#E76F51"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E76F51" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">UKIYO-E</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">WOODBLOCK</text>
+  <g>
+        <circle cx="370" cy="340" r="52" fill="#E76F51" fill-opacity="0.85"/>
+        <path d="M70 455 q60 -55 120 0 t120 0 t160 0" fill="none" stroke="#A8DADC" stroke-width="6" opacity="0.75"/><path d="M70 490 q60 -45 120 0 t120 0 t160 0" fill="none" stroke="#A8DADC" stroke-width="5" opacity="0.6"/><path d="M70 525 q60 -35 120 0 t120 0 t160 0" fill="none" stroke="#A8DADC" stroke-width="4" opacity="0.45"/>
+        <path d="M70 505 q55 -70 120 -20 q50 35 90 -10 q45 -45 95 5 q50 45 95 -10 v55 H70 z" fill="#457B9D" fill-opacity="0.45"/>
+        <g fill="none" stroke="#F5F2EB" stroke-width="1.5" opacity="0.55"><path d="M90 340 h110 q20 -12 40 0 h70 M310 385 h130"/></g>
+        <circle cx="160" cy="330" r="5" fill="#F4A261" opacity="0.85"/><circle cx="200" cy="355" r="5" fill="#F4A261" opacity="0.85"/><circle cx="140" cy="375" r="5" fill="#F4A261" opacity="0.85"/>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#E76F51"/>
+</svg>

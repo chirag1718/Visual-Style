@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-label="NOTEPAD DOODLE visual animation style preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#2E2A24"/>
+      <stop offset="100%" stop-color="#181818"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#3B6FD4" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="720" fill="url(#bg)"/>
+  <rect width="540" height="720" fill="url(#grid)"/>
+  <rect x="24" y="24" width="492" height="672" rx="2" fill="none" stroke="#3B6FD4" stroke-width="1" opacity="0.35"/>
+  <rect x="60" y="72" width="40" height="4" fill="#3B6FD4"/>
+  <text x="60" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#3B6FD4" letter-spacing="5" opacity="0.85">ANIMATION STYLE</text>
+  <text x="60" y="170" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">NOTEPAD</text>
+    <text x="60" y="228" font-family="Arial Black, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#F5F2EB" letter-spacing="1">DOODLE</text>
+  <g>
+        <rect x="100" y="275" width="340" height="290" fill="#F5F2EA" opacity="0.92"/>
+        <line x1="140" y1="275" x2="140" y2="565" stroke="#E58B8B" stroke-width="2"/>
+        <line x1="100" y1="310" x2="440" y2="310" stroke="#B8CCE8" stroke-width="1.5"/><line x1="100" y1="344" x2="440" y2="344" stroke="#B8CCE8" stroke-width="1.5"/><line x1="100" y1="378" x2="440" y2="378" stroke="#B8CCE8" stroke-width="1.5"/><line x1="100" y1="412" x2="440" y2="412" stroke="#B8CCE8" stroke-width="1.5"/><line x1="100" y1="446" x2="440" y2="446" stroke="#B8CCE8" stroke-width="1.5"/><line x1="100" y1="480" x2="440" y2="480" stroke="#B8CCE8" stroke-width="1.5"/><line x1="100" y1="514" x2="440" y2="514" stroke="#B8CCE8" stroke-width="1.5"/><line x1="100" y1="548" x2="440" y2="548" stroke="#B8CCE8" stroke-width="1.5"/>
+        <circle cx="100" cy="295" r="7" fill="none" stroke="#8A8A8A" stroke-width="2"/><circle cx="100" cy="343" r="7" fill="none" stroke="#8A8A8A" stroke-width="2"/><circle cx="100" cy="391" r="7" fill="none" stroke="#8A8A8A" stroke-width="2"/><circle cx="100" cy="439" r="7" fill="none" stroke="#8A8A8A" stroke-width="2"/><circle cx="100" cy="487" r="7" fill="none" stroke="#8A8A8A" stroke-width="2"/><circle cx="100" cy="535" r="7" fill="none" stroke="#8A8A8A" stroke-width="2"/>
+        <g fill="none" stroke="#3B6FD4" stroke-width="2.5" stroke-linecap="round">
+          <path d="M165 335 q25 -25 50 0 t50 0 t50 0"/>
+          <path d="M170 405 l20 25 -20 25 M205 405 l20 25 -20 25"/>
+        </g>
+        <ellipse cx="350" cy="470" rx="55" ry="28" fill="none" stroke="#D64545" stroke-width="3" transform="rotate(-8 350 470)"/>
+        <path d="M175 500 h135" stroke="#D64545" stroke-width="3" stroke-linecap="round"/>
+      </g>
+  <text x="60" y="668" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F5F2EB" letter-spacing="4" opacity="0.45">REELS / SHORTS</text>
+  <circle cx="468" cy="662" r="5" fill="#3B6FD4"/>
+</svg>
